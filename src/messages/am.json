@@ -1,0 +1,35 @@
+{
+  "Index": {
+    "title": "አክሱማዊ",
+    "subtitle": "የጥናት ረዳትዎ",
+    "description": "ለኢትዮጵያ ተማሪዎች በተዘጋጁ የግል የጥናት መሣሪያዎች፣ አካባቢያዊ ይዘቶች እና ፕሪሚየም የመማር ልምድ የአካዳሚክ አቅምዎን ያሳድጉ።",
+    "getStarted": "ይጀምሩ",
+    "login": "ግባ",
+    "signup": "ተመዝገብ",
+    "premium": "ፕሪሚየም",
+    "features": "ባህሪያት",
+    "studyClock": "የጥናት ሰዓት",
+    "educationalHierarchy": "የትምህርት ደረጃ"
+  },
+  "Auth": {
+    "login": "ግባ",
+    "signup": "ተመዝገብ",
+    "email": "ኢሜይል",
+    "password": "የይለፍ ቃል",
+    "fullName": "ሙሉ ስም",
+    "noAccount": "መለያ የለዎትም?",
+    "haveAccount": "መለያ አለዎት?"
+  },
+  "StudyClock": {
+    "title": "የጥናት ሰዓት",
+    "start": "ጀምር",
+    "pause": "አቁም",
+    "reset": "እንደገና ጀምር",
+    "work": "ጥናት",
+    "break": "እረፍት"
+  },
+  "Common": {
+    "loading": "በመጫን ላይ...",
+    "error": "ስህተት ተከስቷል"
+  }
+}

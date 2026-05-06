@@ -1,0 +1,35 @@
+{
+  "Index": {
+    "title": "Aksumawi",
+    "subtitle": "Your Ultimate Study Companion",
+    "description": "Unlock your academic potential with personalized study tools, localized content, and a premium learning experience tailored for Ethiopian students.",
+    "getStarted": "Get Started",
+    "login": "Login",
+    "signup": "Sign Up",
+    "premium": "Premium",
+    "features": "Features",
+    "studyClock": "Study Clock",
+    "educationalHierarchy": "Educational Hierarchy"
+  },
+  "Auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "StudyClock": {
+    "title": "Study Clock",
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "work": "Work",
+    "break": "Break"
+  },
+  "Common": {
+    "loading": "Loading...",
+    "error": "Error occurred"
+  }
+}
